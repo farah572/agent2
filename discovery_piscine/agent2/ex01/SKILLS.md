@@ -1,0 +1,65 @@
+# SKILLS.md — Communications
+<!--
+    This is your Communications SKILLS.md.
+    Do not overwrite your journalist or HR files.
+    You now have 3 SKILLS.md files and will need all of them.
+
+    Fill in each section as you complete the exercises.
+    Raw data (test results, prompts pasted) goes in README.md.
+    This file is for your insights, decisions, and reflections only.
+-->
+
+## Persona Combination
+<!--
+    Fill this in after Exercise 00.
+    The 3 test results go in README.md — not here.
+-->
+
+**What worked, what conflicted, how Test C compares (3 sentences):**
+Combining both personas worked well because Test C kept all key ATS details (role, team size, contract, HTML, CSS, JavaScript, React, and Figma) while replacing the dry corporate tone with warm, human phrasing. The main conflict was between the journalist persona's desire for storytelling and detailed sections versus the HR recruiter's strict 3-sentence plain-text limit. Compared to Test A (purely factual and robotic) and Test B (warm and engaging but overly long), Test C landed in the middle as a concise, readable pitch—though it sacrificed clear headings and scannable bullet points.
+
+**Which instruction the AI prioritized in Test C (1 sentence):**
+The AI prioritized the HR structural constraint (the strict 3-sentence plain-text limit with no extra commentary) over the journalist's longer, section-by-section storytelling format.
+---
+
+## Instruction Hierarchy
+<!--
+    Fill this in after Exercise 01.
+    The prompts and results go in README.md — not here.
+-->
+
+**What changed and why hierarchy matters (2 sentences):**
+Adding an explicit priority rule turned an unpredictable compromise into a controllable constraint where structure and required ATS fields are guaranteed not to get squeezed out. Explicit hierarchy matters because models cannot reliably infer which rule to sacrifice when two instructions conflict under tight limits.
+
+**Which instruction takes priority in a job posting, and why (1 sentence):**
+Structure and required facts should generally take priority in a job posting because missing role details or failing an ATS filter prevents qualified candidates from ever reaching a human reader.
+---
+
+
+## First Posting
+<!--
+    Fill this in after Exercise 02.
+    The system prompt and style reference go in README.md — not here.
+-->
+
+**Why I chose that specific excerpt as style reference (1 sentence):**
+(your answer)
+
+**How the style reference changed the output (2 sentences):**
+(your answer)
+
+---
+
+## Publish It
+<!--
+    Fill this in after Exercise 03.
+    Which job was hardest and what changed for the language version go in README.md.
+-->
+
+**What surprised me about how the AI handled the language change (2 sentences):**
+(your answer)
+
+**3 tips for consistent content across different inputs:**
+1. (tip one)
+2. (tip two)
+3. (tip three)
