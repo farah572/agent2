@@ -47,16 +47,3 @@ I chose the Tina Zaid persona excerpt because it captures the exact warm, energe
 Compared to just describing the style in words, the reference anchored the pitch and closing in a more conversational, direct rhythm while still keeping the requirements list clean and scannable. It also cut down on dry corporate filler on the first try, delivering a strong Backend Developer posting in a single API call.
 ---
 
-## Publish It
-<!--
-    Fill this in after Exercise 03.
-    Which job was hardest and what changed for the language version go in README.md.
--->
-
-**What surprised me about how the AI handled the language change (2 sentences):**
-(your answer)
-
-**3 tips for consistent content across different inputs:**
-1. (tip one)
-2. (tip two)
-3. (tip three)
