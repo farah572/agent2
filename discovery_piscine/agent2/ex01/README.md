@@ -15,18 +15,14 @@ System prompt used:
  - Open with a compelling, vivid, non-corporate sentence that makes the reader want to apply immediately (journalist constraint: engaging, human, not corporate).
  Include the role, team size, contract, and required skills. Do not add extra commentary.
 
+
 Result:
 Turn skeptical first-timers into vocal fans who actually pick up when you call.
-Role: Customer **What worked, what conflicted, how Test C compares (3 sentences):**
-(your answer)
-
-**Which instruction the AI prioritized in Test C (1 sentence):**
-(your answer)
-
----Success Manager | Team: Sales & Support (8 people)
+Role: Customer Success Manager | Team: Sales & Support (8 people)
 Contract: Full-time, on-site
 Required skills: Strong communication skills, CRM experience, fluent English.
 Apply now to shape every post-sale conversation from day one.
+
 
 ### Step 2 — Explicit Hierarchy
 System prompt used:
